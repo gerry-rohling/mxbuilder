@@ -1,6 +1,6 @@
 {
   "name": "mxbuilder",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "A library that allows you to build C4 MX drawing files with auto placement of entities.",
   "main": "dist/src/MxBuilder.js",
   "types": "dist/src/MxBuilder.d.ts",
@@ -24,14 +24,14 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "jest": "^30.2.0",
-    "npm-check-updates": "^19.3.2",
+    "jest": "^30.3.0",
+    "npm-check-updates": "^19.6.6",
     "ts-jest": "^29.4.6",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "elkjs": "^0.11.0",
-    "fast-xml-parser": "^5.3.6",
+    "elkjs": "^0.11.1",
+    "fast-xml-parser": "^5.5.9",
     "xmlbuilder2": "^4.0.3",
     "xpath": "^0.0.34"
   }
