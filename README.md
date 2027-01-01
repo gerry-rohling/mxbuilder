@@ -10,6 +10,8 @@ This library was built to allow for the easy generation of diagrams.net MX based
 
 ## Installation
 
+Node.js 22 or newer is required.
+
 Install with npm:
 
 ```bash
